@@ -1,0 +1,68 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+streamlit==1.31.0
+
+# Database
+sqlalchemy==2.0.25
+alembic==1.13.1
+
+# Data Processing
+pandas==2.2.0
+numpy==1.26.3
+
+# Visualization
+plotly==5.18.0
+altair==5.2.0
+
+# HTTP Clients
+httpx==0.26.0
+requests==2.31.0
+
+# AI/LLM
+openai==1.10.0  # For DeepSeek API compatibility
+langchain==0.1.5
+langchain-community==0.0.17
+
+# Validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+email-validator==2.1.1
+
+# Environment
+python-dotenv==1.0.1
+
+# Date/Time
+python-dateutil==2.8.2
+pytz==2024.1
+
+# Currency
+forex-python==1.8
+cryptocompare==0.7.6
+
+# PDF Generation
+reportlab==4.0.9
+fpdf2==2.7.7
+
+# Excel Support
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+
+# Authentication (optional)
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# Testing
+pytest==8.0.0
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+httpx==0.26.0
+
+# Utilities
+python-slugify==8.0.1
+colorama==0.4.6
+rich==13.7.0
+
+# Deployment
+gunicorn==21.2.0
